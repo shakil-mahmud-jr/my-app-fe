@@ -13,6 +13,7 @@ function App() {
   return (
     <AppLayout>
       <Routes>
+
         <Route path="/" element={<LandingPage />} />
         <Route path="/dashboard" element={<Dashboard />} />
         <Route path="/requestForm" element={<CustomerRequestForm />} />
