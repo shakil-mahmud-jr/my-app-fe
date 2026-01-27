@@ -1,10 +1,11 @@
 import { Navigate } from "react-router-dom";
-import Dashboard from "./pages/Dashboard";
+import Dashboard from "./pages/AdminDashboard";
 import LandingPage from "./pages/LandingPage";
 import SignUp from "./components/SignUp";
 import SignIn from "./pages/signIn/SignIn.jsx";
 import CustomerRequestForm from "./components/CustomerRequestForm";
 import CustomerRequestList from "./components/CustomerRequestList";
+import AboutPage from "../pages/aboutPage/AboutPage.jsx";
 
 const AppRoutes = [
   {
@@ -27,6 +28,9 @@ const AppRoutes = [
   },
   {
     path: "/request-list", element: <CustomerRequestList />,
+  },
+  {
+    path: "/aboutPage", element: <AboutPage />,
   },
   {
     path: "*", element: <Navigate to="/landingPage" replace />,
